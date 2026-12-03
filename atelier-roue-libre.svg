@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" role="img" aria-label="Atelier de réparation de vélos">
+<rect width="820" height="300" fill="#ecfdf5"/>
+<g fill="none" stroke="#14532d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="290" cy="190" r="70"/><circle cx="530" cy="190" r="70"/>
+<path d="M290 190 L370 100 L480 100 L530 190 M370 100 L420 190 L290 190 M420 190 L480 100 M350 80 L390 80 M480 100 L470 70 L500 70"/>
+</g>
+<text x="410" y="285" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#14532d">Atelier Roue Libre, Vannes</text>
+</svg>
